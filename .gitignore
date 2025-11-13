@@ -1,0 +1,14 @@
+*.pkl
+*.pickle
+*.csv
+*.zip
+*.h5
+*.p
+*.pt
+*.pth
+*.joblib
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
